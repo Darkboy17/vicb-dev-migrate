@@ -1,0 +1,7 @@
+venv
+dist
+*.log
+*.env
+gcs-key.json
+*.jpg
+*.png
